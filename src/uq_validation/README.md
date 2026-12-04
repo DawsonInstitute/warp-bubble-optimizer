@@ -253,7 +253,6 @@ plotly>=5.0.0          # Interactive visualizations
 ### Cross-Repository Integration
 - **negative-energy-generator**: Sensor validation for energy measurement precision
 - **warp-field-coils**: Thermal and vibration validation for coil positioning
-- **artificial-gravity-field-generator**: Multi-physics validation for integrated systems
 
 ## 🔍 Validation Philosophy
 

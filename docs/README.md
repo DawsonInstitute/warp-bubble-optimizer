@@ -97,7 +97,6 @@ The main technical reference covering:
 - **Example Code**: Usage examples in various Python files throughout the project
 
 ### External Integration
-- **Energy Repository**: Cross-repository documentation links
 - **Warp Field Coils**: Integration documentation for coil systems
 - **Matter Transporter**: Multi-field superposition documentation
 
