@@ -1,5 +1,5 @@
 ```file-history
-~/Code/asciimath/warp-bubble-optimizer$ find . -path "./.venv" -prune -o -type f -regex '.*\.\(ps1\|py\|sh\|ndjson\|json\|md\|yml\|toml\|h5\|ini\)$' -print | while read file; do stat -c '%Y %n' "$file"; done | sort -nr | while read timestamp file; do echo "$(date -d @$timestamp '+%Y-%m-%d %H:%M:%S') $file"; done | head -n 40
+<workspace>/warp-bubble-optimizer$ find . -path "./.venv" -prune -o -type f -regex '.*\.\(ps1\|py\|sh\|ndjson\|json\|md\|yml\|toml\|h5\|ini\)$' -print | while read file; do stat -c '%Y %n' "$file"; done | sort -nr | while read timestamp file; do echo "$(date -d @$timestamp '+%Y-%m-%d %H:%M:%S') $file"; done | head -n 40
 # LATEST-FILES-LIST-BEGIN
 2025-08-10 21:37:12 ./gaussian_optimize.py
 2025-08-10 21:34:17 ./tests/test_vnv_vector_impulse.py
@@ -43,7 +43,7 @@
 2025-08-08 21:15:04 ./src/supraluminal_prototype/control.py
 # LATEST-FILES-LIST-END
 
-~/Code/asciimath/warp-bubble-optimizer$ ls .. -lt | awk '{print $1, $2, $5, $6, $7, $8, $9}'
+<workspace>/warp-bubble-optimizer$ ls .. -lt | awk '{print $1, $2, $5, $6, $7, $8, $9}'
 # REPO-LIST-BEGIN
 total 252     
 drwxrwxrwx 30 12288 Aug 10 21:37 warp-bubble-optimizer
@@ -103,12 +103,12 @@ drwxrwxrwx 7 4096 Jul 31 19:25 artificial-gravity-field-generator
 ````
 
 ```test-history
-(.venv) ~/Code/asciimath/warp-bubble-optimizer$ python3 -m pytest -q
+(.venv) <workspace>/warp-bubble-optimizer$ python3 -m pytest -q
 # PYTEST-RESULTS-BEGIN
 ============================= test session starts ==============================
-platform linux -- Python 3.13.2, pytest-8.4.1, pluggy-1.6.0 -- /home/echo_/Code/asciimath/warp-bubble-optimizer/.venv/bin/python
+platform linux -- Python 3.13.2, pytest-8.4.1, pluggy-1.6.0 -- <workspace>/warp-bubble-optimizer/.venv/bin/python
 cachedir: .pytest_cache
-rootdir: /home/echo_/Code/asciimath/warp-bubble-optimizer
+rootdir: <workspace>/warp-bubble-optimizer
 configfile: pytest.ini
 testpaths: tests
 plugins: asyncio-1.1.0
@@ -145,7 +145,7 @@ tests/test_vnv_vector_impulse.py::test_trajectory_accuracy_improves_with_steps P
 # PYTEST-RESULTS-END
 # Notes: Test discovery is intentionally scoped to tests/ via pytest.ini. Optional demo suites
 # that require heavy or non-standard deps are dependency-gated and skipped when unavailable.
-~/Code/asciimath$ grep -r "importerskip" --include="*.py" --exclude="progress_log_processor.py" . | wc -l
+<workspace>$ grep -r "importerskip" --include="*.py" --exclude="progress_log_processor.py" . | wc -l
 # IMPORTERSKIP-RESULTS-BEGIN
 0
 # IMPORTERSKIP-RESULTS-END
