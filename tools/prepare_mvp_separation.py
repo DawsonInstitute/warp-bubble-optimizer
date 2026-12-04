@@ -32,7 +32,7 @@ class MVPModuleSeparator:
         self.source_dir = Path(source_dir)
         if target_mvp_dir is None:
             # Use the existing empty repo directory
-            self.target_mvp_dir = Path("C:/Users/sherri3/Code/asciimath/warp-bubble-mvp-simulator")
+            self.target_mvp_dir = Path(os.environ.get("ARCTICODER_WORKSPACE", Path(__file__).resolve().parents[2])) / "warp-bubble-mvp-simulator"
         else:
             self.target_mvp_dir = Path(target_mvp_dir)
     
@@ -243,7 +243,7 @@ from pathlib import Path
 
 def migrate_mvp_files():
     source_dir = Path(".")
-    target_dir = Path("C:/Users/sherri3/Code/asciimath/warp-bubble-mvp-simulator")
+    target_dir = Path(os.environ.get("ARCTICODER_WORKSPACE", Path(__file__).resolve().parents[2])) / "warp-bubble-mvp-simulator"
     
     file_mappings = {
 """
